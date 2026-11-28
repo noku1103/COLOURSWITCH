@@ -50,7 +50,7 @@ score = 0
 game_over = False
 
 # Colour switching timer - decreases the time interval as difficulty increases
-colour_switch_interval = 3000
+colour_switch_interval = 3000*2 
 last_switch_time = pygame.time.get_ticks()
 
 
