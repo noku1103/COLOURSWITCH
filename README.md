@@ -1,0 +1,2 @@
+The code focuses on a player's hand-eye coordination as the colours switch after an interval and the player has to get the character through the matchinmg-coloured wall in order to win. There are no lives implemented in the game so if a player does not reach the correct wall, they lose instantly. The game operates using the up and down arrows or the w and s arrows for movement with w for up and s for down. Press R to restart. 
+The classes implemented are as follows: the character, the walls, the colours, the sizes, the time itervals and the display 
