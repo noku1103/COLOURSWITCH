@@ -21,12 +21,12 @@ clock = pygame.time.Clock()
 RED = (255, 0, 0)
 BLUE = (0, 0, 255)
 GREEN = (0, 255, 0)
-YELLOW = (255, 255, 0)
+PINK = (255, 192, 203)
 WHITE = (255, 255, 255)
 BLACK = (0, 0, 0)
 GREY = (40, 40, 40)
 
-COLOURS = [RED, BLUE, GREEN, YELLOW]
+COLOURS = [RED, BLUE, GREEN, PINK]
 
 # Fonts
 FONT = pygame.font.SysFont("arial", 28)
